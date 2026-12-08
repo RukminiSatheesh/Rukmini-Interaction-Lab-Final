@@ -1,0 +1,15 @@
+{
+  "name": "finn-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finn — a small, local-first file organising helper",
+  "main": "main.js",
+  "productName": "Finn",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check main.js && node --check preload.js"
+  },
+  "devDependencies": {
+    "electron": "^34.3.0"
+  }
+}
